@@ -40,4 +40,4 @@ The main goal of this dashboard is to track, categorize, and analyze organizatio
 ---
 
 ## 👤 Author
-- **Adarsh**
+- **Adarsh Dubey**
