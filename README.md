@@ -14,7 +14,7 @@ The main goal of this dashboard is to track, categorize, and analyze organizatio
 - **KPI Summary:** Instant snapshot of total expenditure, budget vs. actual spent, and variance.
 - **Dynamic Filtering:** Slicers to filter data by date, department, and expense type.
 
----
+
 
 ## 🛠️ Tools & Technologies
 - **Microsoft Excel:** Pivot Tables, Advanced Formulas, Slicers, Data Visualization
