@@ -26,9 +26,10 @@ The main goal of this dashboard is to track, categorize, and analyze organizatio
 
 ---
 
-## 📸 Dashboard Preview  
-(<img width="1691" height="672" alt="image" src="https://github.com/user-attachments/assets/c0e4ddac-2256-4e58-9fcf-09f818f5c0d0" />
-)
+## 📸 Dashboard Preview
+
+<img width="1691" height="672" alt="image" src="https://github.com/user-attachments/assets/c0e4ddac-2256-4e58-9fcf-09f818f5c0d0" />
+
 
 ---
 
